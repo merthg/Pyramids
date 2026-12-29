@@ -58,7 +58,7 @@
   function drawCylinder(o){
     const x=o.model[12],y=o.model[13],z=o.model[14];
     const sx=Math.hypot(o.model[0],o.model[1],o.model[2]),sy=Math.hypot(o.model[4],o.model[5],o.model[6]),sz=Math.hypot(o.model[8],o.model[9],o.model[10]);
-    const a=project(x,y-sy*.5,z),b=project(x,y+sy*.5,z),rx=Math.max(2,Math.max(sx,sz)*7*a.k);
+    const b=project(x,y-sy*.5,z),a=project(x,y+sy*.5,z),rx=Math.max(2,Math.max(sx,sz)*7*a.k);
     ctx.fillStyle=rgba(o.color,.73);ctx.fillRect(a.x-rx,a.y,rx*2,b.y-a.y);
     ellipse(a.x,a.y,rx,Math.max(2,rx*.35),rgba(o.color,1.25));
     ellipse(b.x,b.y,rx,Math.max(2,rx*.34),rgba(o.color,.66));
